@@ -1,9 +1,11 @@
-hie  hie  !
+⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀⠀ ⠀ ⠀  ⠀ ⠀♰⠀ ;⠀  hie⠀ hie ⠀!
  
 ![scientists reveal the hi](https://github.com/D3rlord3sspouse/D3rlord3sspouse/blob/bc19a9f7aad507b668f201d2ffc29aafcbd5b6d3/screenshot5_20260515141605.png)
 
-D3rlord3s  soulmate  speaking  !!
+⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀selective⠀ sharing⠀ d3rlord3⠀ yume 𓏼 𖹭
 
-doubles  dni  unless  friends  !
+⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀D3rlord3s⠀ soulmate⠀ !!
 
-   [strawpage](https://d3rlord3sspouse.straw.page)
+⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀𓏼_✚ doubles⠀ int⠀⠀w/⠀ caution⠀ unless⠀ friends⠀ !
+
+  [strawpage](https://d3rlord3sspouse.straw.page)
